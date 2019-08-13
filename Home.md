@@ -15,7 +15,7 @@ We recommend using AWS [API Gateway Client](https://www.npmjs.com/package/aws-ap
  1. Download and install latest [nodejs](https://nodejs.org/en/) for your target platform.
  2. Git clone this project to your computer
    ```
-   git clone https://code.entelligentsia.in/boni/mfipartnerapi-example.git ./
+   git clone https://github.com/goldsip/mfipartnerapi-example.git ./
    ```
  3. On the command line go to the folder where the project is cloned.
  4. Execute the following command to download and save all required nodejs dependencies.
@@ -42,6 +42,13 @@ We recommend using AWS [API Gateway Client](https://www.npmjs.com/package/aws-ap
         }
     }
    ```  
+
+***
+
+> If **config/credentials.json** does not exist in your cloned repository, create one.  This file is excluded from the code repository because of the confidential nature of credential information.  DO NOT PUBLISH your credentials.json to a public repository.  Keep it safe and protected.
+
+***
+      
  6. You can now run a basic test case that will check
     1. Your configuration is updated correctly (**config/credentials.json**).
     2. Your credentials are correct and is usable with API server.
