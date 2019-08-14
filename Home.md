@@ -23,6 +23,28 @@ We recommend using AWS [API Gateway Client](https://www.npmjs.com/package/aws-ap
     npm install  
     ```
  5. Update the **config/credentials.json**.  You would have received a JSON snippet with your specific access credentials.
+    ***
+
+    > Default "Credential Profile" used is "test" and will work correctly with your default credentials.json.  You can setup multiple profiles if system has provided you more than one "credential".  For example to manage Staging Vs. Production APIs.  Profile switching is managed using an environment variable - **mygold_stage** .  You can add this environment variable with appropriate profile name to use a different credential.
+
+    ```bash
+    #To use dev profile in credentials.json
+    mygold_stage=dev
+    export mygold_stage
+
+    ```
+
+    ```bash
+    #To use test profile in credentials.json (This is default)
+    mygold_stage=test
+    export mygold_stage
+
+    ```
+
+    [How to setup environment variables(]https://www.schrodinger.com/kb/1842)
+
+    ***
+
    ```js
     {
         "dev":{
