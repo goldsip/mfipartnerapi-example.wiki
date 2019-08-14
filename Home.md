@@ -51,7 +51,7 @@ We recommend using AWS [API Gateway Client](https://www.npmjs.com/package/aws-ap
 
         },    
         "test":{
-            "user":"***AAAAAAA***",
+            "user":"AAAAAAA",
             "password":"BBBBBB",
             "userPool":"CCCCCCCC",
             "appClient":"DDDDDDD",
