@@ -45,7 +45,7 @@ We recommend using AWS [API Gateway Client](https://www.npmjs.com/package/aws-ap
     ```
     ***
 
-   ```js
+   ```json
     {
         "dev":{
 
